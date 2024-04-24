@@ -1,0 +1,1 @@
+Meer informatie over genomen beslissingen
